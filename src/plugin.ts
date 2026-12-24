@@ -117,7 +117,6 @@ export default class StickyHeadingsPlugin extends Plugin {
     }
   }
 
-  // eslint-disable-next-line @typescript-eslint/no-misused-promises
   async onload() {
     // File-based debug trace: drop a `debug.txt` into the plugin folder to
     // enable anchor debug logging and mirror it to `debug-trace.jsonl` next to

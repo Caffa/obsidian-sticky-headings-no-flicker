@@ -37,7 +37,7 @@ export default class StickyHeadingsSetting extends PluginSettingTab {
     return this.plugin.settings;
   }
 
-  update(data: ISetting) {
+  update(data?: ISetting) {
     this.plugin.settings = { ...this.plugin.settings, ...data };
     void this.plugin.saveSettings();
     this.plugin.onSettingChanged();

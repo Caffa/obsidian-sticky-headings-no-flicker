@@ -35,8 +35,7 @@ export function getHeadingsWithOffsetPreview(
   const boundaryOffset = getBoundaryOffset(view, settings);
   let heightSum = 0;
   // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
-  const sections = view?.previewMode?.renderer?.sections;
-  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
+  const sections = view?.previewMode?.renderer?.sections as { html: string; height?: number }[] | undefined;
   if (!sections) {
     const domOffsets = getPreviewOffsetsDOM(view, headings, boundaryOffset);
     if (domOffsets) return domOffsets;
@@ -52,7 +51,6 @@ export function getHeadingsWithOffsetPreview(
       index,
     }));
   }
-  // @ts-expect-error height not defined in obsidian typing
   sections.forEach(({ html, height = 0 }) => {
     if (isHeadingRegex.test(html)) {
       headingsOffset.push(heightSum);
