@@ -38,6 +38,9 @@ export default class StickyHeadingsSetting extends PluginSettingTab {
   }
 
   update(data?: ISetting) {
+    // Obsidian 1.16+ calls SettingTab#update() with no arguments; our update is
+    // an internal set-and-save helper, so a bare call is a no-op.
+    if (data === undefined) return;
     this.plugin.settings = { ...this.plugin.settings, ...data };
     void this.plugin.saveSettings();
     this.plugin.onSettingChanged();
