@@ -4,7 +4,20 @@
 >
 > This is a community-maintained fork of [Zhou Hua's](https://github.com/zhouhua) excellent [Sticky Headings](https://github.com/zhouhua/obsidian-sticky-headings) plugin. The primary goal is to fix the flickering issue and keep the codebase stable. No major feature changes are planned beyond ensuring a smooth, reliable experience.
 
-![GitHub Release](https://img.shields.io/github/v/release/zhouhua/obsidian-sticky-headings?include_prereleases&style=flat) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/zhouhua/obsidian-sticky-headings/total?style=flat)
+## I took over this project because it wasn't maintained
+
+Upstream's last commit was January 2025 and its last release 2.1.3. I use this plugin daily on desktop and mobile, so I forked it and now maintain it as the continuation. See [UPSTREAM-STATUS.md](UPSTREAM-STATUS.md) for the details.
+
+What differs from upstream:
+
+* **No-flicker rendering:** offset-invariant gates and heading-signature skip gates so headers stop flickering while scrolling and typing (the fork's namesake).
+* **Mobile:** scroller fallback chains for editor/preview DOM, capture-phase listeners, mount retries, and safe-area handling so sticky headers work on phones.
+* **Lifecycle hardening:** survives lazy plugin loading and hot-reload, rebinds stale views, clean unload.
+* **Positioning:** live desktop/mobile top and left offset sliders, inline-title offset handling, z-index fixes.
+* **Debug tooling:** append-only debug trace (enabled by a `debug.txt` marker in the plugin folder), build stamps, gated diagnostics.
+* **Rebrand:** plugin id rebranded to `sticky-headings-no-flicker` so it can coexist with the original; this fork's releases run 2.1.4 → 2.4.1.
+
+![GitHub Release](https://img.shields.io/github/v/release/Caffa/obsidian-sticky-headings-no-flicker?include_prereleases&style=flat) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/Caffa/obsidian-sticky-headings-no-flicker/total?style=flat)
 
 > [!NOTE]
 >
