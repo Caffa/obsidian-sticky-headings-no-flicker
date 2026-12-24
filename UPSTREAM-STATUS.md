@@ -8,6 +8,6 @@ Upstream: [zhouhua/obsidian-sticky-headings](https://github.com/zhouhua/obsidian
 
 This fork ([Caffa/obsidian-sticky-headings-no-flicker](https://github.com/Caffa/obsidian-sticky-headings-no-flicker)) is the maintained continuation. Do not expect upstream merges, issue responses, or releases — stop checking upstream.
 
-Fork position as of 2026-12-25: 64 commits ahead of `upstream/master`, 0 behind (verified via `git rev-list --left-right --count upstream/master...master`).
+Fork position as of 2026-12-25: 67 commits ahead of `upstream/master`, 0 behind (verified via `git rev-list --left-right --count upstream/master...master`; the count includes this commit and grows with every fork commit).
 
 The `upstream` git remote is kept only for this comparison.
